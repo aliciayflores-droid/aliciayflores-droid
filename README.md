@@ -1,32 +1,48 @@
-# ¡Hola, soy Alicia Vergara! 👋
-### Supply Chain & Data Analyst | Business Intelligence
+# Hi, I'm Alicia Vergara! 👋 | ¡Hola, soy Alicia Vergara!
 
-Profesional con sólida experiencia operativa en logística y cadena de suministro, apasionada por transformar datos complejos en decisiones estratégicas y optimización de procesos mediante analítica avanzada.
+### Supply Chain & Operations Data Analyst | Business Intelligence
 
----
+Bilingual Industrial Engineer with a Master’s Degree in Logistics, specialized in turning operational datasets into strategic business decisions using Python, SQL, Power BI, and Excel.
 
-### 🛠️ Stack Tecnológico y Habilidades
-- **Análisis de Datos & Programación:** SQL (PostgreSQL), Python (Pandas, NumPy, Matplotlib)
-- **Visualización & BI:** Power BI (DAX, Power Query), Excel Avanzado (Tablas Dinámicas, Modelos de Datos)
-- **Supply Chain Analytics:** Optimización de Inventarios (Control ABC, EOQ, Stock de Seguridad), Order Batching & Picking, Análisis de Causa Raíz (RCA)
-- **Idiomas:** Español (Nativo), Inglés (C2 - Avanzado/Bilingüe)
+*Ingeniera Industrial bilingüe con Maestría en Logística, especializada en transformar datos operativos en decisiones estratégicas mediante Python, SQL, Power BI y Excel.*
 
 ---
 
-### 🚀 Proyectos Destacados (Bootcamp & Práctica)
-* **[Evaluación de Movilidad Urbana y Productividad Económica]https://github.com/aliciayflores-droid/movilidadurbana-actividadeconomica**
-  * *Herramientas:* Python, Pandas, NumPy, EDA.
-  * *Descripción:* Análisis de conjuntos de datos complejos (TomTom Traffic Index y OECD) para evaluar la eficiencia de transporte y su impacto en la productividad urbana, generando recomendaciones estratégicas de inversión.
-* **[Análisis del Desempeño Financiero y Costos Operativos] https://github.com/aliciayflores-droid/Analisis_de_desempeno_financiero_SQL**
-  * *Herramientas:* SQL (PostgreSQL), Agregaciones, JOINs.
-  * *Descripción:* Consultas avanzadas sobre bases de datos relacionales para auditar transacciones, evaluar el margen operativo por unidad de negocio y proponer reestructuraciones basadas en el ROI.
-* **[Resumen Ejecutivo Ventas Walmart]https://github.com/aliciayflores-droid/Resumen_Ejecutivo_Ventas_Walmart**
-  * *Herramientas:* Excel Avanzado, XLOOKUP, Dashboards Ejecutivos.
-  * *Descripción:* Creación de un tablero ejecutivo para analizar volúmenes de venta regionales y calcular la eficiencia de espacio de venta ($/m^2$), optimizando el layout comercial.
+### 🛠 Tech Stack & Core Skills | Habilidades Técnicas
+
+* **Data Analysis & Coding:** SQL (PostgreSQL), Python (Pandas, NumPy, Matplotlib)
+* **BI & Visualization:** Power BI (DAX, Power Query), Advanced Excel (Pivot Tables, Macros, XLOOKUP)
+* **Operations & Supply Chain:** Inventory Optimization (ABC, EOQ, Safety Stock), Order Batching & Picking, Root Cause Analysis (RCA), KPI Tracking
+* **Languages:** English (C2 - Bilingual), Spanish (Native)
 
 ---
 
-### 📫 ¿Cómo conectar conmigo?
-- **LinkedIn:** [Perfil de LinkedIn](https://www.linkedin.com/in/alicia-yamilet-vergara-flores-8017aba8)[cite: 2]
-- **Correo:** aliciay.vergaraflores@gmail.com[cite: 2]
-- **Ubicación:** Puebla, México[cite: 2]
+### 🚀 Featured Projects | Proyectos Destacados
+
+* **[Urban Mobility & Economic Productivity](https://github.com)**
+  * *Tools:* Python, Pandas, NumPy, EDA.
+  * *EN:* Cleaned and merged traffic and economic datasets to identify cities needing transit infrastructure investments.
+  * *ES:* Limpieza e integración de datos de tráfico y economía para identificar ciudades candidatas a inversión en transporte.
+
+* **[Financial Performance & Operational Cost Analysis](https://github.com)**
+  * *Tools:* SQL (PostgreSQL), JOINs, Subqueries, Aggregations.
+  * *EN:* Audited transaction records and regional marketing ROI to propose cost restructuring strategies.
+  * *ES:* Auditoría de transacciones y ROI regional para proponer reestructuración de costos operativos.
+
+* **[Walmart Sales Executive Summary](https://github.com)**
+  * *Tools:* Advanced Excel, Pivot Tables, XLOOKUP, Dashboards.
+  * *EN:* Built an executive dashboard evaluating retail space efficiency ($\$/m^2$) to optimize store layouts.
+  * *ES:* Tablero ejecutivo para evaluar la eficiencia de espacio comercial ($\$/m^2$) y optimizar la distribución en tienda.
+
+* **[Commercial Performance Analysis](https://github.com)**
+  * *Tools:* Power BI, DAX, Power Query, Data Modeling.
+  * *EN:* Designed interactive dashboards tracking seasonal sales trends and top-performing products across locations.
+  * *ES:* Dashboards interactivos para analizar estacionalidad de ventas y productos líderes por ubicación.
+
+---
+
+### 📫 Connect With Me | Contacta conmigo
+
+* **LinkedIn:** [Alicia Yamilet Vergara Flores](https://linkedin.com)
+* **Email:** aliciay.vergaraflores@gmail.com
+* **Location:** Puebla, Mexico (Open to Remote Roles)
